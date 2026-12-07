@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/changala-properties/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/changala-properties/_next/static/chunks/3qu0b7rmfsllv.js"
+6:I[22016,["$2","$5"],""]
+a:"$Sreact.suspense"
+b:I[36852,["$2","$5"],"SiteHeader"]
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:I[27201,["$2"],"IconMark"]
+:HL["/changala-properties/_next/static/chunks/2i8lj9yar848x.css","style"]
+8:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L12","p":"$@13","v":null,"s":"$8"}}]]
+d:[["children",{"s":"buy","h":96,"d":{"r":"$Le","p":"$@f","v":"$10","s":"$8"},"c":"$Q11"}]]
+9:[["children",{"s":"(public)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/changala-properties/_next/static/chunks/3qu0b7rmfsllv.js","async":true}]],[["$","$a",null,{"fallback":["$","div",null,{"className":"h-16 border-b border-line bg-sand"}],"children":["$","$Lb",null,{}]}],["$","main",null,{"className":"flex-1 pb-16 md:pb-0","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex max-w-xl flex-1 flex-col justify-center px-5 py-20","children":[["$","p",null,{"className":"text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted","children":"Missing page"}],["$","h1",null,{"className":"mt-2 font-serif text-4xl","children":"That page is not on this mockup."}],["$","$L6",null,{"href":"/","className":"mt-6 underline decoration-copper underline-offset-4","children":"Back to Changala Properties"}]]}],[]]}]}],["$","footer",null,{"className":"border-t border-line bg-paper","children":[["$","div",null,{"className":"mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:grid-cols-3","children":[["$","div",null,{"children":[["$","p",null,{"className":"font-serif text-xl","children":"Changala Properties"}],["$","p",null,{"className":"mt-2 text-sm leading-6 text-muted","children":"Rentals and sales in Lusaka. Landlords get a statement of every kwacha."}]]}],["$","div",null,{"className":"text-sm leading-6","children":[["$","p",null,{"children":"Sample office, Rhodes Park, Lusaka"}],["$","p",null,{"className":"text-muted","children":"Monday to Friday, 08:00 to 17:00. Saturday, 08:00 to 13:00."}],["$","p",null,{"className":"mt-2","children":["$","a",null,{"href":"tel:+260970000000","className":"underline decoration-copper underline-offset-4","children":"+260 97 000 0000"}]}],["$","p",null,{"className":"text-xs text-muted","children":"Sample phone number for this mockup."}]]}],["$","div",null,{"className":"flex flex-col gap-2 text-sm","children":[["$","$L6",null,{"href":"/landlords","className":"underline decoration-copper underline-offset-4","children":"For landlords"}],["$","$L6",null,{"href":"/portal","className":"underline decoration-copper underline-offset-4","children":"Sample landlord account"}],["$","$L6",null,{"href":"/contact","className":"underline decoration-copper underline-offset-4","children":"Contact"}]]}]]}],["$","div",null,{"className":"border-t border-line","children":["$","p",null,{"className":"mx-auto max-w-6xl px-5 py-4 text-xs leading-5 text-muted","children":["Concept mockup for discussion. Listings, names, the phone number, and the figures are samples. Commission is shown at a ","sample rate of 10%",". Photographs are of Zambian houses and streets from Wikimedia Commons, including Wiki Loves Africa, and they are not this agency's stock."]}]}]]}],["$","div",null,{"className":"fixed inset-x-0 bottom-0 z-40 flex border-t border-line bg-paper md:hidden","children":[["$","a",null,{"href":"tel:+260970000000","className":"flex-1 py-3 text-center text-sm","children":"Call"}],["$","a",null,{"href":"https://wa.me/260970000000","className":"flex-1 bg-ink py-3 text-center text-sm text-sand","children":"WhatsApp"}]]}]]]}],"p":"$@c","v":null,"s":"$8"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/changala-properties/_next/static/chunks/2i8lj9yar848x.css","precedence":"next"}],["$","script","script-0",{"src":"/changala-properties/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","className":"-w-5uq_variable zWEdKG_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex max-w-xl flex-1 flex-col justify-center px-5 py-20","children":[["$","p",null,{"className":"text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted","children":"Missing page"}],["$","h1",null,{"className":"mt-2 font-serif text-4xl","children":"That page is not on this mockup."}],["$","$L6",null,{"href":"/","className":"mt-6 underline decoration-copper underline-offset-4","children":"Back to Changala Properties"}]]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Homes for sale · Changala Properties"}],["$","meta","1",{"name":"description","content":"Concept mockup for a Lusaka managing agent. Sample homes to rent and buy, and a landlord account with statements and transaction history."}],["$","link","2",{"rel":"icon","href":"/changala-properties/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$8"}},"a":"$@1a","u":"$@1b","b":"PYAGlTSCD7vDIazqBPELi"}
+1c:"/changala-properties/_next/static/chunks/1vk8xlkw6bjf9.js"
+1d:I[3574,["$2","$5","$1c"],"ListingBrowser"]
+1e:I[97367,["$2"],"OutletBoundary"]
+e:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]
+12:["$","$1","c",{"children":[[["$","header",null,{"className":"mx-auto max-w-6xl px-5 pb-2 pt-10","children":[["$","p",null,{"className":"text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted","children":"For sale"}],["$","h1",null,{"className":"mt-2 max-w-3xl font-serif text-4xl leading-[1.05] sm:text-5xl","children":"Homes and stands for sale"}],["$","div",null,{"className":"mt-4 max-w-2xl text-base leading-7 text-muted","children":["$","p",null,{"children":"Asking prices in kwacha, for houses, townhouses, and residential stands."}]}]]}],["$","$a",null,{"fallback":["$","p",null,{"className":"px-5 py-10","children":"Loading listings…"}],"children":["$","$L1d",null,{"purpose":"sale"}]}]],[["$","script","script-0",{"src":"/changala-properties/_next/static/chunks/1vk8xlkw6bjf9.js","async":true}]],["$","$L1e",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+8:300
+1f:null
+1b:true
+8:C
+1a:0
+f:"$undefined"
+c:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

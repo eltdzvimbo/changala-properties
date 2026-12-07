@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:"/changala-properties/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/changala-properties/_next/static/chunks/3zt_16xndew4w.js"
+6:I[22016,["$2","$5"],""]
+a:I[97367,["$2"],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[97367,["$2"],"$d"]
+10:"MetadataBoundary"
+11:I[97367,["$2"],"$10"]
+13:I[68027,["$2"],"default",1]
+:HL["/changala-properties/_next/static/chunks/2i8lj9yar848x.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto flex max-w-xl flex-1 flex-col justify-center px-5 py-20","children":[["$","p",null,{"className":"text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted","children":"Missing page"}],["$","h1",null,{"className":"mt-2 font-serif text-4xl","children":"That page is not on this mockup."}],["$","$L6",null,{"href":"/","className":"mt-6 underline decoration-copper underline-offset-4","children":"Back to Changala Properties"}]]}],[["$","script","script-0",{"src":"/changala-properties/_next/static/chunks/3zt_16xndew4w.js","async":true,"nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/changala-properties/_next/static/chunks/2i8lj9yar848x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/changala-properties/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"-w-5uq_variable zWEdKG_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex max-w-xl flex-1 flex-col justify-center px-5 py-20","children":[["$","p",null,{"className":"text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted","children":"Missing page"}],["$","h1",null,{"className":"mt-2 font-serif text-4xl","children":"That page is not on this mockup."}],["$","$L6",null,{"href":"/","className":"mt-6 underline decoration-copper underline-offset-4","children":"Back to Changala Properties"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[["$","link","0",{"rel":"stylesheet","href":"/changala-properties/_next/static/chunks/2i8lj9yar848x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PYAGlTSCD7vDIazqBPELi"}
+8:C
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+14:I[27201,["$2"],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Changala Properties"}],["$","meta","1",{"name":"description","content":"Concept mockup for a Lusaka managing agent. Sample homes to rent and buy, and a landlord account with statements and transaction history."}],["$","link","2",{"rel":"icon","href":"/changala-properties/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L14","3",{}]]
