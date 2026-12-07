@@ -12,7 +12,7 @@ export default function ContactPage() {
       <PageIntro kicker="Contact" title="Call, or send a WhatsApp.">
         <p>WhatsApp is the direct line. The number below is a sample for this mockup.</p>
       </PageIntro>
-      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-8 md:grid-cols-2">
+      <div className="mx-auto grid max-w-[1700px] gap-8 px-5 py-8 md:grid-cols-2">
         <div className="border border-line bg-paper p-5">
           <p className="font-serif text-2xl">{site.office}</p>
           <p className="mt-3 text-sm leading-6 text-muted">{site.hours}</p>

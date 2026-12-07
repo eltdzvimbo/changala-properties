@@ -13,7 +13,7 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="mx-auto grid max-w-6xl gap-8 px-5 pb-8 pt-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+      <section className="mx-auto grid max-w-[1700px] gap-8 px-5 pb-8 pt-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
         <div>
           <p className="text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted">
             Lusaka · Rentals and sales
@@ -26,7 +26,7 @@ export default function HomePage() {
             deductions, and the balance paid to their bank.
           </p>
         </div>
-        <div className="relative aspect-[4/3] bg-sand-deep">
+        <div className="relative aspect-[16/10] w-full bg-sand-deep">
           <Image
             src="/photos/suburbs.jpg"
             alt="A Lusaka suburban road lined with boundary walls"
@@ -39,11 +39,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 pb-14">
+      <section className="mx-auto max-w-[1700px] px-5 pb-14">
         <HomeSearch />
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 pb-14">
+      <section className="mx-auto max-w-[1700px] px-5 pb-14">
         <div className="flex items-end justify-between gap-4">
           <h2 className="font-serif text-3xl">A few of the homes</h2>
           <Link href="/rent" className="text-sm underline decoration-copper underline-offset-4">
@@ -58,7 +58,7 @@ export default function HomePage() {
       </section>
 
       <section className="bg-ink text-sand">
-        <div className="mx-auto max-w-6xl px-5 py-12">
+        <div className="mx-auto max-w-[1700px] px-5 py-12">
           <p className="text-[0.72rem] font-medium uppercase tracking-[0.18em] text-sand/70">
             Sample statement · Mrs Banda · {statement.label}
           </p>
@@ -94,7 +94,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-14">
+      <section className="mx-auto max-w-[1700px] px-5 py-14">
         <h2 className="font-serif text-3xl">How a managed rental works</h2>
         <ol className="mt-6 grid gap-6 md:grid-cols-3">
           <li className="border-t-2 border-copper pt-4">
@@ -113,7 +113,7 @@ export default function HomePage() {
       </section>
 
       <section className="border-t border-line">
-        <div className="mx-auto max-w-6xl px-5 py-12">
+        <div className="mx-auto max-w-[1700px] px-5 py-12">
           <h2 className="font-serif text-3xl">Areas</h2>
           <ul className="mt-5 flex flex-wrap gap-2">
             {areas.map((area) => (

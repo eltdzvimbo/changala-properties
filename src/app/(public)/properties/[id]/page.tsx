@@ -39,7 +39,7 @@ async function PropertyDetails({ params }: { params: Promise<{ id: string }> }) 
   ].filter((fact): fact is string => Boolean(fact));
 
   return (
-    <article className="mx-auto max-w-6xl px-5 py-8">
+    <article className="mx-auto max-w-[1700px] px-5 py-8">
       <Link
         href={property.purpose === "rent" ? "/rent" : "/buy"}
         className="text-sm underline decoration-copper underline-offset-4"

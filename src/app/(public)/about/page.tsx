@@ -16,7 +16,7 @@ export default function AboutPage() {
           landlord account: a record of what was collected, what was spent, and what was paid out.
         </p>
       </PageIntro>
-      <div className="mx-auto max-w-6xl space-y-5 px-5 py-8 leading-7">
+      <div className="mx-auto max-w-[1700px] space-y-5 px-5 py-8 leading-7">
         <p className="max-w-2xl">
           The office in this prototype is in Rhodes Park. The homes on the site are in Kabulonga, Ibex Hill,
           Woodlands, Roma, Chalala, and Meanwood. Kitwe and Ndola can be added when there is stock there.

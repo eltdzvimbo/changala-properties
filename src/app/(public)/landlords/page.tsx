@@ -20,7 +20,7 @@ export default function LandlordsPage() {
           your bank. You can also open the history of a single property.
         </p>
       </PageIntro>
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-8 lg:grid-cols-[0.9fr_1.1fr]">
+      <div className="mx-auto grid max-w-[1700px] gap-10 px-5 py-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="space-y-5 leading-7">
           <p>
             Arrears sit on their own, separate from a vacant month. If a flat is empty, the statement says so, and

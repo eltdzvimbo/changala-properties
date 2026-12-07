@@ -44,7 +44,7 @@ export function ListingBrowser({ purpose }: { purpose: Purpose }) {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-5 pb-16 pt-6">
+    <div className="mx-auto max-w-[1700px] px-5 pb-16 pt-6">
       <form className="grid gap-3 border border-line bg-paper p-4 sm:grid-cols-4" aria-label="Filter listings">
         <Filter label="Area" value={area} onChange={setArea}>
           <option value="all">All areas</option>
