@@ -1,4 +1,4 @@
-:HL["/changala-properties/_next/static/chunks/2i8lj9yar848x.css","style"]
+:HL["/changala-properties/_next/static/chunks/3md806zxiatr9.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"PYAGlTSCD7vDIazqBPELi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8cACgou0xFYoZJn7RNhm7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
